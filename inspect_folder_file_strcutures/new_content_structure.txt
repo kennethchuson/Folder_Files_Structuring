@@ -1,1 +1,29 @@
-ECHO is on.
+
+├── Testing
+│   ├── test_file.txt
+│   ├── sample_data.csv
+│   ├── notes.txt
+│   ├── reports
+│   │   ├── report_january.txt
+│   │   └── report_february.txt
+│   └── images
+│       ├── image_001.jpg
+│       └── image_002.jpg
+│
+├── Testing_2
+│   ├── config.json
+│   ├── users.csv
+│   ├── logs
+│   │   ├── app.log
+│   │   └── error.log
+│   ├── exports
+│   │   ├── export_2026_01.csv
+│   │   └── export_2026_02.csv
+│   └── backups
+│       ├── backup_01.zip
+│       └── backup_02.zip
+│
+└── inspect_folder_file_strcutures
+    ├── folder_file_paths_generate_new_structure.py
+    ├── folder_file_paths_view.py
+    └── new_content_structure.txt
